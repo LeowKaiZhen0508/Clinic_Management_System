@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+dist/
+*.class
+
+# NetBeans
+nbproject/private/
+
+# VS Code local metadata
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

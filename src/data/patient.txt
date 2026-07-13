@@ -1,0 +1,4 @@
+S0001|Liew Choon Fei|20|M|choonfei@student.tarc.edu.my
+S0002|John|30|M|john@gmail.com
+S0003|Mary|20|F|marry@gmail.com
+S0004|asd|20|M|asd@gmail.com

@@ -1,0 +1,8 @@
+MED0001|Paracetamol|Pain reliever and fever reducer|5.5|70|20|Painkiller
+MED0002|Amoxicillin|Antibiotic for bacterial infections|12.8|50|15|Antibiotic
+MED0003|Vitamin C|Immune system support|8.2|185|30|Vitamin
+MED0004|Loratadine|Antihistamine for allergies|7.9|75|25|Antihistamine
+MED0005|Metformin|Diabetes medication|15.3|51|20|Diabetes
+MED0006|Aspirin|Blood thinner and pain reliever|6.4|120|40|Painkiller
+MED0007|Omeprazole|Acid reflux medication|9.7|80|25|Digestive
+MED0008|Atorvastatin|Cholesterol medication|18.5|37|15|Cardiovascular

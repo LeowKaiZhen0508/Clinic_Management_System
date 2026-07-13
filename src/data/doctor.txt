@@ -1,0 +1,4 @@
+D001|Alice|Smith|Cardiology|alice@example.com|012-3456789|Active|40|F
+D002|asd|asd|General Practitioner|asd@gmail.com|1233322132|Active|25|M
+D003|Bob|Lim|Neurologist|bob.lim@gmail.com|1234492839|Active|30|M
+D004|asd|asd|asd|asd@gmail.com|0123345636|Active|30|M

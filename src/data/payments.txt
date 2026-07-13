@@ -1,0 +1,10 @@
+PF6A15541;PT001;175.0;2025-08-27T19:58:37;Paid;Consultation: RM30.00; Treatment: RM120.00; Medicine Paracetamol x10: RM25.00
+P0E140F6D;PT001;175.0;2025-08-27T20:16:31;Paid;Consultation: RM30.00; Treatment: RM120.00; Medicine Paracetamol x10: RM25.00
+P868E1C32;PT001;150.0;2025-08-28T08:24:25;Pending;Consultation C001: RM30.00; Treatment T001: RM120.00; Totals => Consultation: RM30.00; Treatment: RM120.00; Medicine: RM0.00; GrandTotal: RM150.00
+P364201E1;S0001;100.0;2025-08-28T08:32:06;Paid;test
+P86C16290;S0002;0.0;2025-08-28T08:43:06;Pending;Auto-billing for patient S0002; Totals => Consultation: RM0.00; Treatment: RM0.00; Medicine: RM0.00; GrandTotal: RM0.00
+PFDB6ECC1;S0001;0.0;2025-08-28T08:43:17;Paid;Auto-billing for patient S0001; Totals => Consultation: RM0.00; Treatment: RM0.00; Medicine: RM0.00; GrandTotal: RM0.00
+PF413235B;S0001;130.0;2025-08-28T08:49:30;Paid;yapapappaa
+P804BF061;S0001;255.0;2025-08-29T16:10:27;Paid;Consultation C001: RM0.00; Consultation C003: RM0.00; Consultation C004: RM0.00; Consultation C006: RM0.00; Consultation C007: RM0.00; Treatment T4: RM55.00; Treatment T77456: RM200.00; Totals => Consultation: RM0.00; Treatment: RM255.00; Medicine: RM0.00; GrandTotal: RM255.00
+P1E218603;S0001;331.5;2025-08-29T16:21:58;Paid;Consultation C001: RM0.00; Consultation C003: RM0.00; Consultation C004: RM0.00; Consultation C006: RM0.00; Consultation C007: RM0.00; Treatment T4: RM55.00; Treatment T77456: RM200.00; Treatment T5: RM76.50; Totals => Consultation: RM0.00; Treatment: RM331.50; Medicine: RM0.00; GrandTotal: RM331.50
+P0EE0B282;S0002;100.0;2025-08-29T16:25:02;Paid;Consultation C008: RM0.00; Treatment T2: RM100.00; Totals => Consultation: RM0.00; Treatment: RM100.00; Medicine: RM0.00; GrandTotal: RM100.00
